@@ -3,31 +3,87 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101312">
-<meta name="description" content="Independent software projects, including a Windows music player with Android and Android TV versions in development.">
-<title>Independent Software</title>
+<meta name="theme-color" content="#101510">
+<meta name="description" content="Independent software focused on music and media. Explore the Windows release of Music Player and follow its Android and Android TV development.">
+<title>Independent Software | Music and Media</title>
 <style>
-:root{--bg:#101312;--panel:#181e1a;--line:#303a32;--text:#f1f3ef;--muted:#a5aea5;--accent:#c5ed78;--width:1100px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--width),calc(100% - 48px));margin:auto}
-header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font-size:12px;font-weight:800;letter-spacing:.17em}.brand b{color:var(--accent)}nav{display:flex;gap:27px;color:var(--muted);font-size:13px}nav a:hover{color:var(--accent)}
-.hero{padding:112px 0 94px}.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:750}.hero h1{font-size:clamp(48px,7.5vw,88px);line-height:1.01;letter-spacing:-.065em;font-weight:680;margin:22px 0;max-width:850px}.hero h1 span{color:var(--accent)}.lead{max-width:620px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:11px 17px;border-radius:4px;background:var(--accent);color:#17200f;font-size:13px;font-weight:750}.btn.secondary{background:transparent;border:1px solid var(--line);color:var(--text)}.btn:hover{filter:brightness(1.08)}
-section{padding:65px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:25px}.number{font-size:10px;letter-spacing:.2em;color:var(--accent)}h2{font-size:35px;line-height:1.15;letter-spacing:-.045em;margin:7px 0 0}.side-note{max-width:330px;color:var(--muted);font-size:13px}
-.project{display:grid;grid-template-columns:.88fr 1.12fr;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}.art{min-height:330px;display:grid;place-items:center;background:radial-gradient(ellipse at center,#34452d 0,#1c271e 42%,#151a17 76%)}.record{width:166px;height:166px;border-radius:50%;border:1px solid #9fc66a;display:grid;place-items:center;box-shadow:0 0 90px #b8e76b20,inset 0 0 35px #b8e76b18}.record svg{width:66px;stroke:var(--accent);fill:none;stroke-width:1.5}.project-copy{padding:38px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.state{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);border:1px solid #52613f;border-radius:30px;padding:4px 10px}.project h3{font-size:29px;letter-spacing:-.04em;margin:15px 0 7px}.project p{color:var(--muted);margin:0 0 18px}.facts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 23px}.fact{font-size:11px;color:#c1c9bf;border:1px solid var(--line);padding:4px 9px;border-radius:4px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:45px}.about p{color:var(--muted);margin:0 0 15px}.about strong{color:var(--text);font-weight:650}.focus{display:grid;gap:10px}.focus-item{padding:17px 19px;background:var(--panel);border:1px solid var(--line);border-radius:6px}.focus-item span{display:block;color:var(--accent);font-size:10px;letter-spacing:.16em;margin-bottom:4px}.focus-item b{font-size:15px;font-weight:650}
-.next{display:grid;grid-template-columns:1fr 1fr;gap:14px}.next article{padding:24px;border:1px solid var(--line);background:var(--panel);border-radius:7px}.next h3{margin:0 0 7px;font-size:18px}.next p{margin:0;color:var(--muted);font-size:13px}
-.community{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:30px;border:1px solid var(--line);background:var(--panel);border-radius:7px}.community h2{font-size:25px}.community p{color:var(--muted);font-size:13px;margin:7px 0 0}
-footer{border-top:1px solid var(--line);padding:23px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:720px){.wrap{width:calc(100% - 32px)}nav{gap:13px;font-size:11px}.hero{padding:78px 0}.section-head{display:block}.side-note{margin-top:10px}.project{grid-template-columns:1fr}.art{min-height:230px}.project-copy{padding:25px}.about,.next{grid-template-columns:1fr}.community{align-items:flex-start;flex-direction:column}}
+:root{color-scheme:dark;--bg:#0d110e;--surface:#151c16;--surface2:#1b241c;--line:#303b31;--text:#f1f4ed;--muted:#aab5a8;--soft:#778477;--accent:#c4ed79;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.wordmark{font-size:12px;letter-spacing:.17em;font-weight:800}.wordmark i{font-style:normal;color:var(--accent)}nav{display:flex;gap:28px;color:var(--muted);font-size:13px}nav a:hover,footer a:hover{color:var(--accent)}
+.hero{padding:112px 0 100px;position:relative}.eyebrow,.index{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:750}.hero h1{font-size:clamp(48px,8vw,91px);line-height:.99;letter-spacing:-.075em;font-weight:680;max-width:900px;margin:24px 0}.hero h1 span{color:var(--accent)}.intro{max-width:650px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.button{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid var(--accent);border-radius:4px;background:var(--accent);color:#15200e;font-size:12px;font-weight:800;transition:.2s}.button:hover{filter:brightness(1.08);transform:translateY(-1px)}.button.ghost{background:transparent;border-color:var(--line);color:var(--text)}.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:66px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.hero-meta b{color:var(--text);font-weight:650}
+section{padding:76px 0;border-top:1px solid var(--line)}.section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}.section-top h2{font-size:clamp(30px,4vw,43px);letter-spacing:-.055em;line-height:1.1;margin:9px 0 0}.section-note{max-width:360px;color:var(--muted);font-size:13px;margin:0}
+.featured{display:grid;grid-template-columns:.92fr 1.08fr;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}.visual{min-height:390px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#3b5031 0,#202d20 35%,#121914 75%)}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #c4ed7926;border-radius:50%;width:280px;height:280px}.visual:after{width:350px;height:350px}.disc{width:184px;height:184px;border-radius:50%;position:relative;z-index:1;border:1px solid #b4dc78;display:grid;place-items:center;background:repeating-radial-gradient(circle,#19231a 0 5px,#273528 6px 7px);box-shadow:0 0 70px #c4ed7924}.disc:after{content:"";width:43px;height:43px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 13px #26351e}.visual-label{position:absolute;bottom:22px;left:24px;color:#d0dfc8;font-size:10px;letter-spacing:.18em;text-transform:uppercase}.featured-copy{padding:clamp(25px,4vw,48px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.status{border:1px solid #566b43;border-radius:30px;padding:4px 10px;color:var(--accent);font-size:10px;letter-spacing:.12em;text-transform:uppercase}.featured h3{font-size:32px;letter-spacing:-.05em;margin:17px 0 8px}.featured-copy p{color:var(--muted);font-size:14px;margin:0 0 13px}.platforms{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 25px}.platform{border:1px solid var(--line);border-radius:4px;padding:5px 9px;font-size:11px;color:#d0d9cd}.platform.soon{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:18px}.tile{padding:22px;border:1px solid var(--line);background:var(--surface);border-radius:6px}.tile .symbol{color:var(--accent);font-size:19px;margin-bottom:13px}.tile h3{font-size:15px;margin:0 0 7px}.tile p{font-size:12px;color:var(--muted);margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about-copy p{color:var(--muted);margin:0 0 16px}.about-copy strong{color:var(--text);font-weight:650}.principles{display:grid;gap:0}.principle{padding:17px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:52px 1fr;gap:12px}.principle:first-child{border-top:1px solid var(--line)}.principle small{color:var(--accent);font-size:10px;letter-spacing:.12em}.principle b{font-size:14px;font-weight:650}.principle p{font-size:12px;color:var(--muted);margin:3px 0 0}
+.roadmap{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.roadmap article{padding:25px;border:1px solid var(--line);background:var(--surface);border-radius:6px}.roadmap .tag{font-size:10px;color:var(--accent);letter-spacing:.13em;text-transform:uppercase}.roadmap h3{margin:9px 0 5px;font-size:19px}.roadmap p{margin:0;color:var(--muted);font-size:13px}
+.connect{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:30px;border:1px solid var(--line);border-radius:7px;background:linear-gradient(110deg,#1a241a,#141a15)}.connect h2{font-size:27px;letter-spacing:-.04em;margin:7px 0}.connect p{font-size:13px;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);padding:23px 0;color:var(--soft);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.wrap{width:calc(100% - 32px)}header{height:68px}nav{gap:14px;font-size:11px}.hero{padding:78px 0 65px}.hero-meta{margin-top:45px}.section-top{display:block}.section-note{margin-top:12px}.featured{grid-template-columns:1fr}.visual{min-height:265px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr;gap:30px}.connect{align-items:flex-start;flex-direction:column}}
+@media(max-width:440px){nav{gap:10px}.wordmark{font-size:10px}.grid,.roadmap{grid-template-columns:1fr}.hero h1{font-size:49px}}
 </style>
 </head>
 <body>
-<header class="wrap"><a class="brand" href="#">INDEPENDENT <b>SOFTWARE</b></a><nav><a href="#projects">Projects</a><a href="#studio">Studio</a><a href="#updates">Next</a></nav></header>
-<main>
-<section class="hero wrap"><div class="kicker">Independent software development</div><h1>Music software<br>for the devices <span>you use.</span></h1><p class="lead">A Windows music player is the first release. Android and Android TV versions are in development and are planned for a future release.</p><div class="actions"><a class="btn" href="#projects">See the current project</a><a class="btn secondary" href="https://github.com/CryingBuda?tab=repositories">GitHub repositories ↗</a></div></section>
-<section id="projects"><div class="wrap"><div class="section-head"><div><div class="number">01 / PROJECT</div><h2>Music Player</h2></div><p class="side-note">Available platform: Windows. Android versions are planned and in development.</p></div><article class="project"><div class="art"><div class="record"><svg viewBox="0 0 64 64"><path d="M25 12v31a8 8 0 1 1-5-7.4V20l27-6v25a8 8 0 1 1-5-7.4V8z"/><path d="M25 21l22-5"/></svg></div></div><div class="project-copy"><span class="state">Current release · Windows</span><h3>Music Player</h3><p>A music player for Windows. The current version is being developed for desktop use, with Android and Android TV ports coming soon.</p><p>Future versions are intended to bring the player to Android phones and televisions. Release information, screenshots and downloads will be added here as each version is ready.</p><div class="facts"><span class="fact">Windows</span><span class="fact">Android · coming soon</span><span class="fact">Android TV · coming soon</span></div><a class="btn secondary" href="https://github.com/CryingBuda?tab=repositories">Project repositories ↗</a></div></article></div></section>
-<section id="studio"><div class="wrap"><div class="section-head"><div><div class="number">02 / STUDIO</div><h2>What I'm working towards.</h2></div></div><div class="about"><div><p>This is an independent software workspace for projects focused on <strong>music, media and entertainment</strong>.</p><p>The first project is a Windows music player. Android and Android TV ports are in development, with other media-centre software planned for the future.</p><p>Each project will have its own information, downloads, development notes and support space as it takes shape.</p></div><div class="focus"><div class="focus-item"><span>01 / DESKTOP</span><b>Build and maintain the Windows release</b></div><div class="focus-item"><span>02 / ANDROID</span><b>Bring the player to Android phones</b></div><div class="focus-item"><span>03 / ANDROID TV</span><b>Adapt the player for television screens</b></div></div></div></div></section>
-<section id="updates"><div class="wrap"><div class="section-head"><div><div class="number">03 / WHAT'S NEXT</div><h2>Coming up.</h2></div></div><div class="next"><article><h3>Android port</h3><p>An Android version of the music player is in development.</p></article><article><h3>Android TV port</h3><p>A version designed for Android TV is also in development.</p></article></div></div></section>
-<section id="community"><div class="wrap"><div class="community"><div><div class="number">04 / COMMUNITY</div><h2>Follow the projects.</h2><p>Visit GitHub for repositories and development updates.</p></div><a class="btn" href="https://github.com/CryingBuda">GitHub profile ↗</a></div></div></section>
+<header class="wrap">
+  <a class="wordmark" href="#top">INDEPENDENT <i>SOFTWARE</i></a>
+  <nav aria-label="Main navigation"><a href="#player">Player</a><a href="#about">About</a><a href="#roadmap">Roadmap</a></nav>
+</header>
+<main id="top">
+  <div class="wrap hero">
+    <div class="eyebrow">Independent software · Music · Media</div>
+    <h1>Thoughtful tools.<br><span>Made for listening.</span></h1>
+    <p class="intro">A growing collection of software projects built around music and media. The first release is a feature-rich music player for Windows, with Android and Android TV editions in development.</p>
+    <div class="actions"><a class="button" href="#player">Explore the player <span aria-hidden="true">&nbsp;↘</span></a><a class="button ghost" href="https://github.com/CryingBuda?tab=repositories" target="_blank" rel="noopener noreferrer">Browse repositories ↗</a></div>
+    <div class="hero-meta"><span><b>01</b> Current project</span><span><b>Windows</b> Available platform</span><span><b>Android / TV</b> In development</span></div>
+  </div>
+
+  <section id="player"><div class="wrap">
+    <div class="section-top"><div><div class="index">01 / Current project</div><h2>Music Player</h2></div><p class="section-note">A desktop listening experience with deep library, appearance and sound customisation.</p></div>
+    <article class="featured">
+      <div class="visual" role="img" aria-label="Abstract record-inspired artwork"><div class="disc"></div><span class="visual-label">Music Player · Windows edition</span></div>
+      <div class="featured-copy"><span class="status">Current release · Windows</span><h3>Your music, your setup.</h3>
+        <p>The Windows player brings together music-library management, playback tools and a highly configurable interface. Personalise its appearance, shape the sound and organise the way you listen.</p>
+        <p>The Windows edition is the current platform. Android and Android TV versions are being developed as separate ports and are not presented as released products.</p>
+        <div class="platforms"><span class="platform">Windows · Current</span><span class="platform soon">Android · In development</span><span class="platform soon">Android TV · In development</span></div>
+        <a class="button ghost" href="https://github.com/CryingBuda?tab=repositories" target="_blank" rel="noopener noreferrer">Find project repositories ↗</a>
+      </div>
+    </article>
+    <div class="grid">
+      <article class="tile"><div class="symbol">◉</div><h3>Personalise the interface</h3><p>Multiple visual styles, colour controls, typography, backgrounds, panels and layout options.</p></article>
+      <article class="tile"><div class="symbol">♫</div><h3>Explore your library</h3><p>Library organisation, playlists, ratings, favourites, search and playback statistics.</p></article>
+      <article class="tile"><div class="symbol">≋</div><h3>Shape the sound</h3><p>Audio controls include equalisation, tone adjustments, stereo options and other listening settings.</p></article>
+      <article class="tile"><div class="symbol">▤</div><h3>Lyrics and playback</h3><p>Synchronized lyrics, queue controls, Auto DJ and a sleep timer.</p></article>
+      <article class="tile"><div class="symbol">◌</div><h3>Visual details</h3><p>Album artwork treatments, colour-aware backgrounds and animated interface details.</p></article>
+      <article class="tile"><div class="symbol">⌁</div><h3>Connected listening</h3><p>Device-link and streaming features are part of the player’s wider development.</p></article>
+    </div>
+  </div></section>
+
+  <section id="about"><div class="wrap">
+    <div class="section-top"><div><div class="index">02 / About</div><h2>Built around the experience.</h2></div></div>
+    <div class="about">
+      <div class="about-copy">
+        <p>This is an independent software workspace focused on <strong>music, media and entertainment</strong>. The aim is to make useful applications with room for personality, customisation and careful attention to the details people interact with every day.</p>
+        <p>The music player is the first project. Its Windows release is the current foundation, while phone and television editions are being developed to bring the experience to more screens.</p>
+        <p>Projects will be documented individually, with their own release information and support details as they become available. This page will reflect confirmed releases rather than announce unfinished work as ready.</p>
+      </div>
+      <div class="principles">
+        <div class="principle"><small>01</small><div><b>Useful by design</b><p>Features should serve the listening and media experience.</p></div></div>
+        <div class="principle"><small>02</small><div><b>Room to customise</b><p>Give people meaningful control over how their software looks and behaves.</p></div></div>
+        <div class="principle"><small>03</small><div><b>Developed across platforms</b><p>Build for each device with its own interface and practical needs in mind.</p></div></div>
+        <div class="principle"><small>04</small><div><b>Clear release information</b><p>Keep platform availability and project progress straightforward.</p></div></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="roadmap"><div class="wrap">
+    <div class="section-top"><div><div class="index">03 / Development</div><h2>What's taking shape.</h2></div><p class="section-note">These are development directions, not download announcements.</p></div>
+    <div class="roadmap">
+      <article><span class="tag">In development</span><h3>Android</h3><p>A phone edition of the music player, developed as a dedicated Android application.</p></article>
+      <article><span class="tag">In development</span><h3>Android TV</h3><p>A television edition designed around Android TV and its different navigation needs.</p></article>
+    </div>
+  </div></section>
+
+  <section id="follow"><div class="wrap"><div class="connect"><div><div class="index">04 / Follow development</div><h2>Projects live on GitHub.</h2><p>Explore available repositories and follow the work as projects develop.</p></div><a class="button" href="https://github.com/CryingBuda?tab=repositories" target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a></div></div></section>
 </main>
-<footer><div class="wrap foot"><span>INDEPENDENT SOFTWARE</span><span><a href="https://github.com/CryingBuda">GitHub</a></span></div></footer>
-</body></html>
+<footer><div class="wrap foot"><span>INDEPENDENT SOFTWARE</span><span><a href="https://github.com/CryingBuda" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></span><span>© 2026</span></div></footer>
+</body>
+</html>
