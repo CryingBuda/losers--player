@@ -1,25 +1,25 @@
-# Independent Software
+# Projects
 
-Software projects focused on music, media and entertainment.
+A collection of independent software projects focused on music and media.
 
 ## Current project
 
 ### Music Player
 
-A music player currently available for **Windows**.
+A music player currently available for Windows.
 
 | Platform | Status |
 | --- | --- |
-| Windows | Current version |
+| Windows | Available |
 | Android | In development |
 | Android TV | In development |
 
-The Android and Android TV ports are planned as separate versions of the player, with release information added when they are ready.
+The Android and Android TV editions are separate ports in development. They are not released yet.
 
-## About this repository
+## Repository
 
-This repository contains the files for the studio's GitHub Pages site. Project source code and releases will be linked from their own repositories when available.
+This repository contains the project hub page and its supporting files. Application source code and release downloads will be published in their own repositories when available.
 
-## Links
+## Developer
 
-- [GitHub profile](https://github.com/CryingBuda)
+GitHub: [@CryingBuda](https://github.com/CryingBuda)
