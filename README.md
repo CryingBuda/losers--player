@@ -1,25 +1,23 @@
 # Projects
 
-A collection of independent software projects focused on music and media.
+Independent software projects focused on music and media.
 
-## Current project
+## Music Player
 
-### Music Player
+A Windows music player with companion apps for Android phones and Android TV.
 
-A music player currently available for Windows.
+The Android apps connect to the Windows player over a local network (LAN) and stream music directly from the PC. They are companion clients, not standalone ports of the full Windows application.
 
-| Platform | Status |
+| Component | Availability |
 | --- | --- |
-| Windows | Available |
-| Android | In development |
-| Android TV | In development |
+| Windows player | Available |
+| Android companion app | Available |
+| Android TV companion app | Available |
 
-The Android and Android TV editions are separate ports in development. They are not released yet.
+## About this repository
 
-## Repository
-
-This repository contains the project hub page and its supporting files. Application source code and release downloads will be published in their own repositories when available.
+This repository contains the project hub page and its supporting files. Application source code and release downloads may be published in separate repositories.
 
 ## Developer
 
-GitHub: [@CryingBuda](https://github.com/CryingBuda)
+[ @CryingBuda ](https://github.com/CryingBuda)
